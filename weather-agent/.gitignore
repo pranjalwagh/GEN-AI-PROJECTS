@@ -1,0 +1,7 @@
+# Secrets
+.env
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc

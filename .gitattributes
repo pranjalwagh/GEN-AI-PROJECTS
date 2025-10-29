@@ -1,0 +1,33 @@
+# Handle line endings automatically for files detected as text
+# and leave all files detected as binary untouched.
+* text=auto
+
+# The above will handle all files NOT listed below.
+
+# These files are text and should be normalized (convert crlf => lf)
+*.py text
+*.md text
+*.txt text
+*.yml text
+*.yaml text
+*.json text
+*.js text
+*.html text
+*.css text
+*.xml text
+*.env text
+*.example text
+
+# These files are binary and should be left untouched
+# (binary is a macro for -text -diff)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.mov binary
+*.mp4 binary
+*.mp3 binary
+*.pdf binary
+*.zip binary
+*.gz binary

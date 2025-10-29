@@ -1,0 +1,14 @@
+# Google Cloud AI Platform
+google-cloud-aiplatform
+
+# Environment variable management
+python-dotenv
+
+# HTTP requests for weather API
+requests
+
+# JSON handling (built-in with Python, but listed for completeness)
+# json - built-in module
+
+# OS and system utilities (built-in with Python)
+# os - built-in module
